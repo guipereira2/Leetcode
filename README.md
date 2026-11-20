@@ -40,3 +40,4 @@
 |654|[Maximum Binary Tree](https://leetcode.com/problems/maximum-binary-tree) | [Python](./Arvore/654_Maximum_Binary_Tree.py) | $${\color{yellow}\text{Médio}}$$ | Árvore |
 |2089|[Find Target Indices After Sorting Array](https://leetcode.com/problems/find-target-indices-after-sorting-array) | [Python](./Busca-Binária/2089_Find_Target_Indices_After_Sorting_Array.py) | $${\color{green}\text{Fácil}}$$ | Busca Binária |
 |2824|[Count Pairs Whose Sum is Less than Target](https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target) | [Python](./Array/2824_Count_Pairs_Whose_Sum_is_Less_than_Target.py) | $${\color{green}\text{Fácil}}$$ | Array |
+|1011|[Capacity To Ship Packages Within D Days](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days) | [Python](./Busca-Binária/1011_Capacity_To_Ship_Packages_Within_D_Days.py) | $${\color{yellow}\text{Médio}}$$ | Busca Binária |
