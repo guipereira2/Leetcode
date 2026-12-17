@@ -42,3 +42,4 @@
 |2824|[Count Pairs Whose Sum is Less than Target](https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target) | [Python](./Array/2824_Count_Pairs_Whose_Sum_is_Less_than_Target.py) | $${\color{green}\text{Fácil}}$$ | Array |
 |1011|[Capacity To Ship Packages Within D Days](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days) | [Python](./Busca-Binária/1011_Capacity_To_Ship_Packages_Within_D_Days.py) | $${\color{yellow}\text{Médio}}$$ | Busca Binária |
 |349|[Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays) | [Python](./Busca-Binária/349_Intersection_of_Two_Arrays.py) | $${\color{green}\text{Fácil}}$$ | Busca Binária |
+|137|[Single Number II](https://leetcode.com/problems/single-number-ii) | [Python](./Array/137_Single_Number_II.py) | $${\color{yellow}\text{Médio}}$$ | Array |
