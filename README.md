@@ -44,3 +44,4 @@
 |349|[Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays) | [Python](./Busca-Binária/349_Intersection_of_Two_Arrays.py) | $${\color{green}\text{Fácil}}$$ | Busca Binária |
 |137|[Single Number II](https://leetcode.com/problems/single-number-ii) | [Python](./Array/137_Single_Number_II.py) | $${\color{yellow}\text{Médio}}$$ | Array |
 |3898|[Find the Degree of Each Vertex](https://leetcode.com/problems/find-the-degree-of-each-vertex) | [Python](./Matriz/3898_Find_the_Degree_of_Each_Vertex.py) | $${\color{green}\text{Fácil}}$$ | Matriz |
+|3731|[Find Missing Elements](https://leetcode.com/problems/find-missing-elements) | [Golang](./Array/3731_Find_Missing_Elements.go) | $${\color{green}\text{Fácil}}$$ | Array |
