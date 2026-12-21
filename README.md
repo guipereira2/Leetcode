@@ -45,3 +45,4 @@
 |137|[Single Number II](https://leetcode.com/problems/single-number-ii) | [Python](./Array/137_Single_Number_II.py) | $${\color{yellow}\text{Médio}}$$ | Array |
 |3898|[Find the Degree of Each Vertex](https://leetcode.com/problems/find-the-degree-of-each-vertex) | [Python](./Matriz/3898_Find_the_Degree_of_Each_Vertex.py) | $${\color{green}\text{Fácil}}$$ | Matriz |
 |3731|[Find Missing Elements](https://leetcode.com/problems/find-missing-elements) | [Golang](./Array/3731_Find_Missing_Elements.go) | $${\color{green}\text{Fácil}}$$ | Array |
+|2373|[Largest Local Values in a Matrix](https://leetcode.com/problems/largest-local-values-in-a-matrix) | [Python](./Matriz/2373_Largest_Local_Values_in_a_Matrix.py) | $${\color{green}\text{Fácil}}$$ | Matriz |
