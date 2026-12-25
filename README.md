@@ -46,3 +46,4 @@
 |3898|[Find the Degree of Each Vertex](https://leetcode.com/problems/find-the-degree-of-each-vertex) | [Python](./Matriz/3898_Find_the_Degree_of_Each_Vertex.py) | $${\color{green}\text{Fácil}}$$ | Matriz |
 |3731|[Find Missing Elements](https://leetcode.com/problems/find-missing-elements) | [Golang](./Array/3731_Find_Missing_Elements.go) | $${\color{green}\text{Fácil}}$$ | Array |
 |2373|[Largest Local Values in a Matrix](https://leetcode.com/problems/largest-local-values-in-a-matrix) | [Python](./Matriz/2373_Largest_Local_Values_in_a_Matrix.py) | $${\color{green}\text{Fácil}}$$ | Matriz |
+|34|[Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array) | [Python](./Busca-Binária/34_Find_First_and_Last_Position_of_Element_in_Sorted_Array.py) | $${\color{yellow}\text{Médio}}$$ | Busca Binária |
