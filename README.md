@@ -51,3 +51,4 @@
 |74|[Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix) | [Python](./Matriz/74_Search_a_2D_Matrix.py) | $${\color{yellow}\text{Médio}}$$ | Matriz / Busca Binária |
 |139|[Word Break](https://leetcode.com/problems/word-break) | [Golang](./String/139_Word_Break.go) | $${\color{yellow}\text{Médio}}$$ | String |
 |287|[Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number) | [Python](./Tabela-Hash/287_Find_the_Duplicate_Number.py) | $${\color{yellow}\text{Médio}}$$ | Array / Tabela Hash |
+|240|[Search a 2D Matrix II](https://leetcode.com/problems/search-a-2d-matrix-ii) | [Python](./Matriz/240_Search_a_2D_Matrix_II.py) | $${\color{yellow}\text{Médio}}$$ | Matriz / Busca Binária |
