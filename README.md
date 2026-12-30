@@ -49,3 +49,4 @@
 |34|[Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array) | [Python](./Busca-Binária/34_Find_First_and_Last_Position_of_Element_in_Sorted_Array.py) | $${\color{yellow}\text{Médio}}$$ | Busca Binária |
 |169|[Majority Element](https://leetcode.com/problems/majority-element) | [Golang](./Tabela-Hash/169_Majority_Element.go) | $${\color{green}\text{Fácil}}$$ | Tabela Hash |
 |74|[Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix) | [Python](./Matriz/74_Search_a_2D_Matrix.py) | $${\color{yellow}\text{Médio}}$$ | Matriz / Busca Binária |
+|139|[Word Break](https://leetcode.com/problems/word-break) | [Golang](./String/139_Word_Break.go) | $${\color{yellow}\text{Médio}}$$ | String |

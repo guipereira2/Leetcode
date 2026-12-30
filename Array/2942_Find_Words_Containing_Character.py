@@ -24,6 +24,7 @@
 
 from typing import List
 
+
 def findWordsContaining(words: List[str], x: str) -> List[int]:
     res = []
     for i, v in enumerate(words):
@@ -32,5 +33,6 @@ def findWordsContaining(words: List[str], x: str) -> List[int]:
 
     return res
 
+
 print(findWordsContaining(["leet", "code"], "e"))
-print(findWordsContaining(["abc","bcd","aaaa","cbc"], "a"))
+print(findWordsContaining(["abc", "bcd", "aaaa", "cbc"], "a"))
